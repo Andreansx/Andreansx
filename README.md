@@ -6,7 +6,7 @@
 I'm a 17 year old CCNA-certified self-taught networking enthusiast running my own Autonomous System, AS218716, and I am focused on internet routing and edge infrastructure, Anycast BGP and Linux-based routing with BIRD. 
 My primary focus and career goal is Service Provider Network Engineering.   
 
-Networking is what I learn for real, but I also mess around with IDA and Claude Code for reverse engineering of software and research.   
+Networking is what I learn for real, but I also mess around with IDA and Claude Code for reverse engineering of software and research. I am also modding a Kukirin electric scooter with FSESC110100, which is also documented [here](https://github.com/Andreansx/aether-kukirin), and I am getting really in depth in the underlying electronics of that scooter along with designing a custom light system with support for VESC drivers and stock Kukirin Lights.    
 
 As of now I'm focused on maintaining and building stuff on top of my own Autonomous System composed of two routers in Zurich and Dusseldorf, connected by wireguard tunnels.    
 And also there will be my own Looking Glass (`bird-lg-go`), served on two PoPs, so it will take advantage of anycast BGP. I would also want to set up my own authoritative NS on those PoPs.    
@@ -48,7 +48,7 @@ Running an i386 Heidenhain TNC640 Vbox appliance under FEXemu on Apple Silicon, 
 
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=Andreansx&repo=TNC640unix&bg_color=191921&hide_border=true&text_color=8D4040&title_color=CE653B&icon_color=AD533E&border_radius=10)](https://github.com/andreansx/TNC640unix)    
 
-ARM64 Apple Silicon & Metal port of the game Casualties: Unknown (up to 7.0 demo)
+ARM64 Apple Silicon & Metal port of the game Casualties: Unknown (up to the full v1.0 version)
 
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=Andreansx&repo=casualties-unknown-apple-silicon&bg_color=191921&hide_border=true&text_color=8D4040&title_color=CE653C&icon_color=AD533E&border_radius=10)](https://github.com/andreansx/casualties-unknown-apple-silicon)    
 
